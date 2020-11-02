@@ -10,3 +10,7 @@ translate_zanata_org.url=https://translate.zanata.org/
 translate_zanata_org.username=yourNameHere
 translate_zanata_org.key=yourKeyHere
 ```
+
+---
+
+Once setup, [[Alice Localization with Zanata]] can be done.
