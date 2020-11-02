@@ -2,7 +2,7 @@
 
 Pushing and pulling translations is handled through the Zanata Maven plugin.
 
-Once the Zanata account and API key are set up, synchronization is a single maven command.
+Once the [[Zanata Client Setup]] is complete, synchronization is a single maven command.
 
 From the root Alice checkout directory run:
 
