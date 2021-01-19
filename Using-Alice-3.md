@@ -1,6 +1,6 @@
 This documentation is for using the compiled Alice application.  You will find the system requirements for running the application and information related to downloading, installing, and running Alice 3.  We have tried to add information for known issues with the platform and answers to frequently asked questions.  If you do not find what you are looking for here don’t hesitate to reach out to us via our contact form for additional support or information.  If you are looking for curricular, lesson, how to, and other content be sure to visit Alice.org to find many more free resources.
 
-Alice 3 System Requirements
+[Alice 3 System Requirements](https://github.com/TheAliceProject/alice3/wiki/Alice-3-System-Requirements)
 
 Downloading and Installing Alice 
 
