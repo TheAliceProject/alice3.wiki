@@ -8,4 +8,4 @@ This documentation is for using the compiled Alice application.  You will find t
 
 [Troubleshooting Known Issues](https://github.com/TheAliceProject/alice3/wiki/Troubleshooting-Known-Issues)
 
-Frequently Asked Questions
+[Frequently Asked Questions](https://github.com/TheAliceProject/alice3/wiki/Frequently-Asked-Questions)
