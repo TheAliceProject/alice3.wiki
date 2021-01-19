@@ -4,9 +4,7 @@ This documentation is for using the compiled Alice application.  You will find t
 
 [Downloading, Installing and Running Alice](https://github.com/TheAliceProject/alice3/wiki/Downloading,-Installing,-and-Running-Alice) 
 
-Running Alice in Other Languages
-
-Contributing to Localization Efforts
+[Running Alice in Different Languages](https://github.com/TheAliceProject/alice3/wiki/Running-Alice-in-Different-Languages)
 
 Troubleshooting Known Issues
 
