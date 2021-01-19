@@ -2,9 +2,7 @@ This documentation is for using the compiled Alice application.  You will find t
 
 [Alice 3 System Requirements](https://github.com/TheAliceProject/alice3/wiki/Alice-3-System-Requirements)
 
-Downloading and Installing Alice 
-
-Starting Alice 3
+[Downloading, Installing and Running Alice](https://github.com/TheAliceProject/alice3/wiki/Downloading,-Installing,-and-Running-Alice) 
 
 Running Alice in Other Languages
 
