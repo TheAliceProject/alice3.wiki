@@ -9,7 +9,7 @@ You can find the EULA [here](https://github.com/TheAliceProject/alice3/blob/mast
 
 It applies to both the use of the application and the source code.
 
-# [Downloading and Using Alice 3](https://github.com/TheAliceProject/alice3/wiki/Using-Alice-3)
+# [Using Alice 3](https://github.com/TheAliceProject/alice3/wiki/Using-Alice-3)
 You can find release builds here on [gitHub](https://github.com/TheAliceProject/alice3/releases) or on the project [webpage](http://www.alice.org/get-alice/alice-3/).
 
 We have added information in this wiki for downloading, installing, and starting up the Alice application, information on known issues to help troubleshoot problems with Alice, and answers to frequently asked questions.  We are constantly working to improve the Alice platform and welcome input on new features and information on bugs found within the software.
