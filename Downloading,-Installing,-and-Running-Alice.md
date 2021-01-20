@@ -1,5 +1,5 @@
 ## Downloading Alice
-The www.alice.org homepage includes a Downloads menu Get Alice. Click on Get Alice on the side bar, as shown. Select the version of Alice you wish to download.  You can also view and download builds here on gitHub from the [releases](https://github.com/TheAliceProject/alice3/releases).
+You can download Alice from the Alice website [here](http://www.alice.org/get-alice/alice-3/).  You can also view and download builds here on gitHub from the [releases](https://github.com/TheAliceProject/alice3/releases).
 
 ## Running the Alice Installer
 
