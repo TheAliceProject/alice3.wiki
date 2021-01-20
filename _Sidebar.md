@@ -6,5 +6,6 @@
   * [Troubleshooting Known Issues](https://github.com/TheAliceProject/alice3/wiki/Troubleshooting-Known-Issues)
   * [Frequently Asked Questions](https://github.com/TheAliceProject/alice3/wiki/Frequently-Asked-Questions)
 * Developing and Building Alice 3
+  * [Alice 3 README](https://github.com/TheAliceProject/alice3/blob/master/README.md)
   * [Alice 3 Repositories](https://github.com/TheAliceProject/alice3/wiki/Alice-3-Repositories)
   * [Contributing to Translation Efforts](https://github.com/TheAliceProject/alice3/wiki/Contributing-to-Translation-Efforts) 
