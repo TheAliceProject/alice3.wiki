@@ -1,3 +1,4 @@
+![Alice Splash Screen](https://github.com/TheAliceProject/alice3/blob/master/installer/installerFiles/SplashScreen.png)
 # What is Alice?
 Alice is an innovative block-based programming environment that makes it easy to create animations, build interactive narratives, or program simple games in 3D. Unlike many of the puzzle-based coding applications Alice motivates learning through creative exploration. Alice is designed to teach logical and computational thinking skills, fundamental principles of programming and to be a first exposure to object-oriented programming. The Alice Project provides supplemental tools and materials for teaching using Alice across a spectrum of ages and subject matter with proven benefits in engaging and retaining diverse and under served groups in computer science education.
 
