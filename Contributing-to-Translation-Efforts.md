@@ -12,7 +12,7 @@ The following link will cause you to automatically join the project upon registr
 
 To help translate the Alice IDE interface join here:
 
-https://app.lokalise.com/public/134876505ffdfffc840312.17456578/
+https://app.lokalise.com/public/342638676005ef256884d4.09313519/
 
 (We will hopefully be adding the player, this documentation, and our website to the platform soon)  You can join multiple projects and we would love your help with all of them.
 
