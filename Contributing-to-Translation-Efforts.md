@@ -30,9 +30,9 @@ We are new to the platform ourselves so feel free to reach out with questions th
 
 There are also some things we added that we hope make it easier for you to have the context you need to make the right translation.
 
-### Screenshots 
+### Screenshots and Context Text
 
-We have added screenshots of the usage for each entry.  In some cases the exact string may not be visible in the image but the part of the application where the string can be found will be represented (we didn't want to take a picture for every single iteration of say the gallery).
+We have added screenshots of the usage for each entry.  In some cases the exact string may not be visible in the image but the part of the application where the string can be found will be represented (we didn't want to take a picture for every single iteration of say the gallery).  We have also added context text to some entries that may give further information about the usage or point to the area of the images you should be paying attention to (not all entries have context text).  This text will appear near the screenshots.
 
 ### Tags
 We have added tags that we hope will clarify and group translations together in ways that tell you where in the interface the item exists.  You can also filter by tags to see the related translation items.  See below.
@@ -40,7 +40,7 @@ We have added tags that we hope will clarify and group translations together in 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_FilterByTag.jpg)
 
 ### Comments
-You may also want to check to see if comments have been added to the string to further context.  See below for where to find comments.
+You may also want to check to see if comments have been added to the string for further context.  See below for where to find comments.  We are still learning but we believe this will also be a place where we can communicate with translators for questions related to a specific string.
 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_Comments.jpg)
 
