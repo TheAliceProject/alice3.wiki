@@ -1,10 +1,10 @@
-If you are interested in helping us localize/translate Alice into another language,the following instructions show you how you can participate.
+If you are interested in helping us localize/translate Alice into another language, the following instructions show you how you can participate.
  
 We use Lokalise, a web-based system for translators, content creators, and developers to manage localization projects. The Alice Project software engineers are responsible for maintaining the localization. This means the Alice software engineers will push the strings to be translated into the Lokalise database for use by participating translators. Once the strings have been translated, the Alice software engineers will pull the translated strings into Alice 3. The translation will not immediately appear in Alice 3.  The changes will be incorporated in the next release of the software.  You can reach out to us via our contact form and we will try to support getting testable or usable builds to aid you in your effort or get you a functioning version sooner if the next official release is not forthcoming.
  
-If you wish to participate as a translator, your responsibility will be to view and translate the Alice 3 strings and to save your translations. Your translation will be checked by reviewers who will give final approval for translations before any translations are pulled into Alice 3. 
+If you wish to participate as a translator, your responsibility will be to view and translate the Alice 3 strings through the Lokalise web interface. Your translations will be checked by reviewers who will give final approval before any translations are pulled into Alice 3. 
  
-To participate as a translator, please following these steps:
+To participate as a translator, please follow these steps:
 
 # Step 1 - Register for Lokalise and join our team.  
 
@@ -12,19 +12,17 @@ The following link will cause you to automatically join the project upon registr
 
 To help translate the Alice IDE interface join here:
 
-https://app.lokalise.com/public/342638676005ef256884d4.09313519/
+https://app.lokalise.com/public/134876505ffdfffc840312.17456578/
 
 (We will hopefully be adding the player, this documentation, and our website to the platform soon)  You can join multiple projects and we would love your help with all of them.
 
-You will be asked to choose the languages you would like to contribute to.  If you would like to contribute to multiple languages you will need to select all languages.  If you have any problems with this process please contact us using the Alice.org contact form and we will assist you in the process.
+You will be asked to choose the languages you would like to contribute to.  If you would like to contribute to multiple languages you will need to select all languages.  If you have any problems with this process please contact us using the  and we will assist you in the process.
 
-By default you will be given translation permissions.  We are definitely interested in people reviewing and approving translations.  If you would like to help us with this and get your translations officially published please contact us via the contact form on Alice.org and provide information about yourself so we can promote you to this role.  The additional information you provide helps the coordinators identify you and establish that you are a capable translator for the language. Links to examples of your work are particularly useful.  
+By default you will be given translation permissions.  We are definitely interested in people reviewing and approving translations.  If you would like to help us with this and get your translations officially published please contact us via the [contact form on Alice.org](https://www.alice.org/contact/) and provide information about yourself so we can promote you to this role.  The additional information you provide helps the coordinators identify you and establish that you are a capable translator for the language. Links to examples of your work are particularly useful.  
 
 # Step 2 - Start Translating!
 
-The Lokalise platform has a number of great support materials for using their platform.  To get started you can look here:
-
-https://docs.lokalise.com/en/articles/2967175-onboarding-guide-for-translators
+The Lokalise platform has a number of great support materials for using their platform.  To get started you can look at their [onboarding guide for translators](https://docs.lokalise.com/en/articles/2967175-onboarding-guide-for-translators)
 
 We are new to the platform ourselves so feel free to reach out with questions through the chat in the app or directly. 
 
@@ -34,10 +32,10 @@ There are also some things we added that we hope make it easier for you to have 
 
 ### Screenshots 
 
-We have added screenshots of the usage for each entry.  In some cases the exact string may not be visible in the image but the context of where the string can be found will be represented (we didn't want to take a picture for every single iteration of say the gallery).
+We have added screenshots of the usage for each entry.  In some cases the exact string may not be visible in the image but the part of the application where the string can be found will be represented (we didn't want to take a picture for every single iteration of say the gallery).
 
 ### Tags
-We have added tags that we hope will give context and group translations in a way that tells you where in the interface the item exists.  You can also filter by tags to easily see the related translation items.  See below.
+We have added tags that we hope will clarify and group translations together in ways that tell you where in the interface the item exists.  You can also filter by tags to see the related translation items.  See below.
 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_FilterByTag.jpg)
 
@@ -47,7 +45,7 @@ You may also want to check to see if comments have been added to the string to f
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_Comments.jpg)
 
 ### Help?!
-We are here to help.  Please reach out if you have any questions about a string.  We hope to add more and more context and comments as needed to make this process as easy as possible.  You can get a hold of us directly or we hope to make sue of the comments and other in app communications as we get more familiar with the platform. 
+We are here to help.  Please reach out if you have any questions about a string.  We hope to add more and more context and comments as needed to make this process as easy as possible.  You can get a hold of us directly or we hope to make use of the comments and other in app communications as we get more familiar with the platform. 
 
 ## Translation Rules
 
@@ -59,7 +57,7 @@ Fortunately Lokalise has a great feature that will allow you to view this reserv
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_DisplayPlaceHolders.jpg)
 
 ### Be case and string sensitive
-Watch out for strings using _ ,camelCase, and be sensitive to casing. In the above image you also see an example of the use of _ the text.  In many cases the string being translated will be used in code and may need to be a single text string.  Be aware of the string being translated and if it is merged into one word via camelCase or _ that you also follow those rules.  Some of the Alice interface also differentiates between uses of a word vie case case and CASE.  It may seem trivial when you are translating but it may have an impact on the readability of the interface so please follow the example when determining casing for your translation.
+Watch out for strings using _ or camelCase, and be sensitive to casing. In the above image you also see an example of the use of _ the text.  In many cases the string being translated will be used in code and may need to be a single text string.  Be aware of the string being translated and if it is merged into one word via camelCase or _ that you also follow those rules.  Some of the Alice interface also differentiates between uses of a word "case" and "CASE".  It may seem trivial when you are translating but it may have an impact on the readability and consistency of the interface so please follow the example when determining casing for your translation.
 
 ### Include formatting code
 Some formatting code may not have been caught by the Lokalise replace with blocks.  If you see things that appear to be code please leave them in the resulting translation.  As seen below.
