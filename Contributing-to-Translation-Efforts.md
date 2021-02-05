@@ -44,6 +44,17 @@ You may also want to check to see if comments have been added to the string for 
 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_Comments.jpg)
 
+### Translation Memory
+The platform will display other strings that may make use of the same word or use the word in a different string.  This translation memory can be a great resource for being consistent on how a word is translated.  We have not automated much of this process since the slight variation in the context of the interface or the location of the word in a sentence may alter the translation.  We would love for the interface to be as consistent as possible so please do look at this an consider.  You can see how the platform displays this information as well as auto-translation suggestions in the following image.
+
+![](https://raw.githubusercontent.com/TheAliceProject/alice3/develop/docs/images/Lokalise_Translation_Memory.png)
+
+### Technology Translation Resources
+
+If you are unsure of the technical translation of a word or would just like to be sure you are correct we highly suggest making use of the Microsoft Language Portal.  They have been doing this for a long time and have standardized a lot of technical and programming terms in their localization efforts that have become industry standards.  Simply go the following URL and input the word you are reviewing and look at the resulting list and determine which case fits the usage the best.
+
+https://www.microsoft.com/en-us/language
+
 ### Help?!
 We are here to help.  Please reach out if you have any questions about a string.  We hope to add more and more context and comments as needed to make this process as easy as possible.  You can get a hold of us directly or we hope to make use of the comments and other in app communications as we get more familiar with the platform. 
 
