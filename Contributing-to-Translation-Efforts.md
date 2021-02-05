@@ -45,7 +45,7 @@ You may also want to check to see if comments have been added to the string for 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/13cecfc30d63278a865b9d0719abf4678b292e25/docs/images/Lokalise_Comments.jpg)
 
 ### Translation Memory
-The platform will display other strings that may make use of the same word or use the word in a different string.  This translation memory can be a great resource for being consistent on how a word is translated.  We have not automated much of this process since the slight variation in the context of the interface or the location of the word in a sentence may alter the translation.  We would love for the interface to be as consistent as possible so please do look at this an consider.  You can see how the platform displays this information as well as auto-translation suggestions in the following image.
+The platform will display other strings that include the same word but use the word in a different context or longer/shorter string.  This translation memory can be a great resource for being consistent on how a word is translated.  We have not automated much of this process since the slight variation in the context of the interface or the location of the word in a sentence may alter the translation.  However, we would love for the interface to be as consistent as possible so please do look at these other translations and consider if the translations should match.  You can see how the platform displays this information as well as auto-translation suggestions in the following image.
 
 ![](https://raw.githubusercontent.com/TheAliceProject/alice3/develop/docs/images/Lokalise_Translation_Memory.png)
 
