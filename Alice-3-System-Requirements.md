@@ -31,3 +31,13 @@ Please have opengl drivers and a Java Runtime Environment.
 # Video Requirements
 
 A frequent cause of problems encountered when attempting to run Alice are out-of-date video drivers. This is recognizable when a red-screen occurs in the scene view or the run-time window when the Run button is clicked.  It may also represent as striations on the render screen.  We recommend updating your graphics card drivers as a possible solution.
+
+We have also found issues with graphic cards compatibility with JOGL (the interaction between Nvidia, Windows, and JOGL).  If you see colored stripes when running Alice worlds this may be the issue.  We found a thread here related to this issue:
+
+http://forum.jogamp.org/SOLVED-Purple-and-Green-Lines-Stripes-on-All-JOGL-Windows-td4040923.html
+
+The last two comments suggest a fix by prioritizing the dedicated card over the integrated.
+[SOLVED] Purple and Green Lines/Stripes on All JOGL Windows
+[SOLVED] Purple and Green Lines/Stripes on All JOGL Windows. I have a JOGL project that used to work perfectly. I moved to a new PC and now it doesn't. Not even the old builds that were packaged...
+
+We hope this helps and are working to further improve Alice all the time so hope that other upgrades and updates may alleviate this issue.  We know changing settings on the computer is not ideal.
