@@ -9,6 +9,14 @@ Updating your graphics cards drivers.  There are many different ways to do this 
 Rendering issues in Alice 3 can sometimes be resolved by adjusting the hardware acceleration of your graphics card.  You will need to look up how to do this on your specific OS.
 After adding objects to the scene they can't be clicked to access the rotation circles (or the translational arrows). 
 
+We have also found issues with graphic cards compatibility with JOGL (the interaction between Nvidia, Windows, and JOGL). If you see colored stripes when running Alice worlds this may be the issue. We found a thread here related to this issue:
+
+http://forum.jogamp.org/SOLVED-Purple-and-Green-Lines-Stripes-on-All-JOGL-Windows-td4040923.html
+
+The last two comments suggest a fix by prioritizing the dedicated card over the integrated. [SOLVED] Purple and Green Lines/Stripes on All JOGL Windows [SOLVED] Purple and Green Lines/Stripes on All JOGL Windows. I have a JOGL project that used to work perfectly. I moved to a new PC and now it doesn't. Not even the old builds that were packaged...
+
+We hope this helps and are working to further improve Alice all the time so hope that other upgrades and updates may alleviate this issue. We know changing settings on the computer is not ideal.
+
 ### When clicking on objects the ground is selected?
 This may also be seen as an inability to select move and rotate handles for selected objects. This is by far our most commonly reported and most frustrating bug.  There are quick fixes that can resolve or allow you to work around this issue:
 
