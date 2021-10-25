@@ -1,10 +1,10 @@
 ### What won't my computer install Alice?
 
-Make sure you have the correct system requirements to install Alice.
+Make sure you have the correct [system requirements](https://github.com/TheAliceProject/alice3/wiki/Alice-3-System-Requirements) to install Alice.
 
 Make sure you have administrator privileges on the computer.
 
-On Windows, your computer may put up a warning that the software is unrecognized. Click "More info" and "Run anyway."  Alice is a reputable app created by Carnegie Mellon University.
+On Windows, your computer may put up a warning that the software is unrecognized. Click "More info" and "Run anyway." 
 
 ### How much does Alice cost?
 Alice is free.  You can download it, install it, teach with it, use it as part of a not-for-profit venture.  Just don't download it and sell it or redistribute it without proper acknowledgement and permission of Carnegie Mellon University.
