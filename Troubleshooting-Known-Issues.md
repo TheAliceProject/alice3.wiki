@@ -2,7 +2,7 @@
 This is known to happen when Alice does not have the required permissions to create supporting user folders when you start Alice the first time.  View the Starting Alice page here for information on allowing permissions for Alice to start.
 
 ### Alice freezes when using 'say' or 'think' procedures on Windows?
-There is a fix for this - go to Alice.org and get the latest build 3.6.0.3 for Alice 3 or Alice 3 with netbeans plugin for Windows.
+There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
 
 ### Alice isn’t displaying as expected?
 A frequent cause of problems encountered when attempting to run Alice are out-of-date video drivers. This is recognizable when a red-screen occurs in the scene view or the run-time window when the Run button is clicked. See the following link for instructions on updating the video drivers of your machine.  This may also show up as striation in textures in the scene.
