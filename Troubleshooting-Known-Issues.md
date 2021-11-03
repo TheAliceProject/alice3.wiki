@@ -32,10 +32,11 @@ http://www.alice.org/resources/how-tos/using-one-shots/
 
 Updating the video drivers of your machine may fix this and other rendering issues. We recommend using the drivers from the manufacturer of your video card, not the more generic Windows Update drivers.
  
+## Code 
+
 ### Audio files won’t play in Alice?
 Alice can play most but not all mp3 and wav files.  We haven’t been able to fully figure out what will help indicate what files will or won’t run in Alice.  We have had success importing the audio file into audacity and reexporting them as the same file type.  You can find Audio how to file on the Alice 3 website in the resources section.
 
-## Code 
 
 ### Alice freezes when using 'say' or 'think' procedures on Windows?
 There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
