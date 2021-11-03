@@ -1,8 +1,9 @@
+## Install and run
+
 ### Alice starts but nothing happens?
 This is known to happen when Alice does not have the required permissions to create supporting user folders when you start Alice the first time.  View the Starting Alice page here for information on allowing permissions for Alice to start.
 
-### Alice freezes when using 'say' or 'think' procedures on Windows?
-There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
+## Graphics
 
 ### Alice isn’t displaying as expected?
 A frequent cause of problems encountered when attempting to run Alice are out-of-date video drivers. This is recognizable when a red-screen occurs in the scene view or the run-time window when the Run button is clicked. See the following link for instructions on updating the video drivers of your machine.  This may also show up as striation in textures in the scene.
@@ -20,6 +21,7 @@ The last two comments suggest a fix by prioritizing the dedicated card over the 
 
 We hope this helps and are working to further improve Alice all the time so hope that other upgrades and updates may alleviate this issue. We know changing settings on the computer is not ideal.
 
+## Scene Setup
 ### When clicking on objects the ground is selected?
 This may also be seen as an inability to select move and rotate handles for selected objects. This is by far our most commonly reported and most frustrating bug.  There are quick fixes that can resolve or allow you to work around this issue:
 
@@ -32,6 +34,17 @@ Updating the video drivers of your machine may fix this and other rendering issu
  
 ### Audio files won’t play in Alice?
 Alice can play most but not all mp3 and wav files.  We haven’t been able to fully figure out what will help indicate what files will or won’t run in Alice.  We have had success importing the audio file into audacity and reexporting them as the same file type.  You can find Audio how to file on the Alice 3 website in the resources section.
+
+## Code 
+
+### Alice freezes when using 'say' or 'think' procedures on Windows?
+There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
+
+### Collision detection doesn't work when using 'isColliding'?
+This is a known bug that was introduced in 3.6.0.2 and newer builds.  The workaround is to use an eventListener (second tab after Scene is the initializeEventListener) to detect if objects are colliding. 
+Button: Add Event Listener >> position/orientation >> addCollisionStartListener.
+
+## Error Messages
 
 ### "Java not found" error message
 You should know that the latest versions of Alice no longer require a Java installation.  We highly recommend you use the latest and greatest Alice version as we have worked hard to fix bugs and implement new features.
