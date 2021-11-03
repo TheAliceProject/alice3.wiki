@@ -39,7 +39,7 @@ Alice can play most but not all mp3 and wav files.  We haven’t been able to fu
 
 
 ### Alice freezes when using 'say' or 'think' procedures on Windows?
-There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
+This problem has been reported on Windows machines with generic graphics drivers. If you are seeing this and not in a position to update the driver, there is a fix for this. Get the latest build 3.6.0.3 for Windows from [Alice.org](https://www.alice.org/get-alice/alice-3/).
 
 ### Collision detection doesn't work when using 'isCollidingWith'?
 This is a known bug that was introduced in 3.6.0.2 and any newer builds.  The workaround is to add an eventListener (second tab after Scene is the initializeEventListener) to detect and update if objects are colliding. 
