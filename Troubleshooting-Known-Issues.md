@@ -42,8 +42,9 @@ Alice can play most but not all mp3 and wav files.  We haven’t been able to fu
 There is a fix for this; go to Alice.org and get the latest build 3.6.0.3 for Alice 3/Alice 3 with netbeans plugin for Windows.
 
 ### Collision detection doesn't work when using 'isCollidingWith'?
-This is a known bug that was introduced in 3.6.0.2 and any newer builds.  The workaround is to use an eventListener (second tab after Scene is the initializeEventListener) to detect if objects are colliding. 
-Button: Add Event Listener >> position/orientation >> addCollisionStartListener.
+This is a known bug that was introduced in 3.6.0.2 and any newer builds.  The workaround is to add an eventListener (second tab after Scene is the initializeEventListener) to detect and update if objects are colliding. 
+Button: Add Event Listener >> position/orientation >> addCollisionStartListener.  Add any moving objects to the custom array.
+The code for 'isCollidingWith' should once that is in.
 
 ## Error Messages
 
