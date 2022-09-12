@@ -34,11 +34,11 @@ This version will create a desktop shortcut and add the program to the drop down
 
 When using non .deb installers
 
-Our Linux Alice release require the installation of Java. Depending on your OS and other installed applications you may or may not have Java installed. For Alice we recommend Java 8. You only need the JRE (though our test was using the full JDK).
+Our Linux Alice release require the installation of Java. Depending on your OS and other installed applications you may or may not have Java installed. For Alice we recommend Java 17 for the latest Alice 3 build (3.7.0.0) and Java 8 for older builds. You only need the JRE (though our test was using the full JDK).
 
 Install the openjdk version using the following:
 
-sudo apt install openjdk-8-jre
+sudo apt install openjdk-17-jre  or sudo apt install openjdk-8-jre
 
 Specific Raspberry Pi 3 requirements:
 
