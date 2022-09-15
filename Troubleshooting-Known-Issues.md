@@ -6,10 +6,13 @@ This is known to happen when Alice does not have the required permissions to cre
 A known issue on M1 Silicon Macs is that sometimes there is no prompt to install Rosetta 2. Rosetta 2 is an interpreter required for Intel apps running on M1 Macs. The solution is to manually install Rosetta 2.  In Terminal, type the following:
 
 `/usr/sbin/softwareupdate --install-rosetta`  (root permission not required)
-/n
+
+
 or
+
+
 `/usr/sbin/softwareupdate --install-rosetta --agree-to-license`  (root permission required)
-/n
+
 ## Graphics
 
 ### Alice isn’t displaying as expected?
