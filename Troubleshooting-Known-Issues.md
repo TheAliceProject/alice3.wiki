@@ -1,5 +1,8 @@
 ## Install and run
 
+### Alice 3 installer stuck on Ventura MacOS 13
+There is a known bug with install4j and 'dark mode' - an appearance setting on MacOS. To get around this, disable dark mode in system preferences and then try installing. 
+
 ### Alice starts but nothing happens?
 This is known to happen when Alice does not have the required permissions to create supporting user folders when you start Alice the first time.  View the Starting Alice page here for information on allowing permissions for Alice to start.
 
