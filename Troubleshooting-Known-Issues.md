@@ -4,7 +4,7 @@
 There is a known bug with install4j and 'dark mode' - an appearance setting on MacOS. To get around this, disable dark mode in system preferences and then try installing. 
 
 ### Alice starts but nothing happens?
-This is known to happen when Alice does not have the required permissions to create supporting user folders when you start Alice the first time.  View the Starting Alice page here for information on allowing permissions for Alice to start.
+This is known to happen when Alice does not have the required permissions to create supporting user folders when you start Alice the first time.  View the Starting Alice page [here](https://github.com/TheAliceProject/alice3/wiki/Downloading,-Installing,-and-Running-Alice#starting-alice-3) for information on allowing permissions for Alice to start.
 
 A known issue on M1 Silicon Macs is that sometimes there is no prompt to install Rosetta 2. Rosetta 2 is an interpreter required for Intel apps running on M1 Macs. The solution is to manually install Rosetta 2.  In Terminal, type the following:
 
