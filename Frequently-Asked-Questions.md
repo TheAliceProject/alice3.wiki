@@ -2,6 +2,8 @@
 
 Make sure you have the correct [system requirements](https://github.com/TheAliceProject/alice3/wiki/Alice-3-System-Requirements) to install Alice.
 
+On MacOS 13, there is a bug with dark mode, you will need to turn off dark mode in System Preferences.
+
 Make sure you have administrator privileges on the computer.
 
 On Windows, your computer may put up a warning that the software is unrecognized. Click "More info" and "Run anyway." 
