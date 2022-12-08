@@ -48,11 +48,11 @@ Updating the video drivers of your machine may fix this and other rendering issu
 ## Code 
 
 ### Audio files won’t play in Alice?
-Alice can play most but not all mp3 and wav files.  We haven’t been able to fully figure out what will help indicate what files will or won’t run in Alice.  We have had success importing the audio file into audacity and reexporting them as the same file type.  You can find Audio how to file on the Alice 3 website in the resources section.
+Alice can play most but not all mp3 and wav files.  We haven’t been able to fully figure out what will help indicate what files will or won’t run in Alice.  We have had success importing the audio file into audacity and reexporting them as the same file type.  You can find Audio 'How to' on the Alice 3 website in the resources section. For MP3 audio files, try up-sampling to stereo 48 or 92 kHz if you have issues with a file.
 
 
 ### Alice freezes when using 'say' or 'think' procedures on Windows?
-This problem has been reported on Windows machines with generic graphics drivers. If you are seeing this and not in a position to update the driver, there is a fix for this. Get the latest build 3.6.0.3 for Windows from [Alice.org](https://www.alice.org/get-alice/alice-3/). If you are using the Netbeans, you will also need to get an updated plugin build [here](https://www.alice.org/get-alice/alice-3-with-netbeans/).
+This problem has been reported on Windows machines with generic graphics drivers. If you are seeing this and not in a position to update the driver, there is a fix for this. Get the latest build for Windows from [Alice.org](https://www.alice.org/get-alice/alice-3/). If you are using the Netbeans, you will also need to get an updated plugin build [here](https://www.alice.org/get-alice/alice-3-with-netbeans/).
 
 ### Collision detection doesn't work when using 'isCollidingWith'?
 This is a known bug where 'isCollidingWith' is not getting the updated position of an object. It was introduced in build 3.6.0.2 and any newer builds.  A workaround is to add an eventListener (second tab after Scene is the initializeEventListener) to detect and update if objects are colliding. 
