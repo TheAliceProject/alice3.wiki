@@ -72,5 +72,6 @@ If you are committed to using older versions of Alice, we have received reports 
 
 ## Crashes
 
+### Reserved words used as method names 
 When naming methods in Alice 3, the following names can cause your project to crash. Until a fix is implemented, avoid using these words as method names:
-Boolean, class, countUpTo, constant, DecimalNumber, doInOrder, doTogether, each, else, enum, extends, forEach, eachTogether, CompletelyHidden, if, in, loop, models, new, Number, PrimeTime, return, static, super, this, TextString, TuckedAway, void, while, WholeNumber, true, false, null
+_Boolean, class, countUpTo, constant, DecimalNumber, doInOrder, doTogether, each, else, enum, extends, forEach, eachTogether, CompletelyHidden, if, in, loop, models, new, Number, PrimeTime, return, static, super, this, TextString, TuckedAway, void, while, WholeNumber, true, false, null_
