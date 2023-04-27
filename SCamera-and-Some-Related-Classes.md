@@ -1,3 +1,5 @@
+![Alice Cameras](https://user-images.githubusercontent.com/766885/234941041-c7aafe60-2f20-4150-829d-7d435d3e4f06.svg)
+
 `SCamera` is the user exposed class.
 It uses annotations in the Java to determine what a user sees in the Alice IDE.
 
