@@ -3,7 +3,7 @@
   * [Alice 3 System Requirements](https://github.com/TheAliceProject/alice3/wiki/Alice-3-System-Requirements)
   * [Downloading, Installing and Running Alice](https://github.com/TheAliceProject/alice3/wiki/Downloading,-Installing,-and-Running-Alice)
   * [Running Alice in Different Languages](https://github.com/TheAliceProject/alice3/wiki/Running-Alice-in-Different-Languages)
-  * [Installing the Alice 3 Netbeans Plugin](https://github.com/TheAliceProject/alice3/wiki/)
+  * [Installing the Alice 3 Netbeans Plugin](https://github.com/TheAliceProject/alice3/wiki/Using-the-Alice-3-Netbeans-Plugin)
   * [Troubleshooting Known Issues](https://github.com/TheAliceProject/alice3/wiki/Troubleshooting-Known-Issues)
   * [Frequently Asked Questions](https://github.com/TheAliceProject/alice3/wiki/Frequently-Asked-Questions)
 * Developing and Building Alice 3
