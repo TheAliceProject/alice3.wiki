@@ -1,0 +1,1 @@
+[Instructions on using the Alice 3 Netbeans Plugin](https://docs.google.com/document/d/1roga01pZ9KMpdwADBIJbNxzQfpkNNrBXIVHDZKdiLLw/edit)
