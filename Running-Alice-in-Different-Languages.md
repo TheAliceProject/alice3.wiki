@@ -10,7 +10,7 @@ First you will need to fully load Alice to be able to reach the preferences menu
 1. Select the desired language from the list.
 1. A popup window tells you to exit and restart Alice. Click the OK button. 
 
-Some of the display text will immediately change to the language you have selected.  Continue to the next steps as some of the interface is generated on start and will not updated until you restart Alice.
+Some of the display text will immediately change to the language you have selected.  Continue to the next steps as some of the interface is generated on start and will not be updated until you restart Alice.
 
 ## Quit and Restart Alice  
 1. Click the Red X button in the upper right of the Alice window or select Alice drop down and quit Alice 3.
