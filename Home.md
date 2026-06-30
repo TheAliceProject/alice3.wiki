@@ -1,5 +1,5 @@
 ![Alice Splash Screen](https://github.com/TheAliceProject/alice3/blob/master/installer/installerFiles/SplashScreen.png)
-# What is Alice 3?
+# What is Alice?
 Alice 3 is an innovative block-based programming environment that makes it easy to create animations, build interactive narratives, or program simple games in 3D. Unlike many of the puzzle-based coding applications Alice motivates learning through creative exploration. Alice is designed to teach logical and computational thinking skills, fundamental principles of programming and to be a first exposure to object-oriented programming. The Alice Project provides supplemental tools and materials for teaching using Alice across a spectrum of ages and subject matter with proven benefits in engaging and retaining diverse and under served groups in computer science education.
 
 The Alice Project is a free open source project making freely available the application as well as the source code for the project.  You will find documentation here for both the use of the compiled and published application as well as the source code of the project.  We welcome the use of the application and invite people to help contribute to the underlying code.  Both of these uses are subject to the EULA with some exceptions made for the use of assets contributed to the project and code used within the project.
